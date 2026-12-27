@@ -1,11 +1,11 @@
 # Sharp Regret for Polynomial and Squared Exponential Bandits
 
-What cumulative regret is achievable in stochastic bandits with polynomial or squared exponential kernels?
+[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/sharp-regret-for-polynomial-and-squared-exponential-bandits.html) | [DOI](https://doi.org/10.5281/zenodo.25673919)
 
-We determine the minimax cumulative regret for squared exponential bandits on a cube of fixed dimension. The proof uses a sharp bound for polynomial actions. Reserved observations and a tournament let the policy eliminate actions without estimating the maximum noise across all regions. For polynomial rewards with D monomials in fixed dimension over T rounds, minimax expected regret is Θ(min{T, √(DT)}), with constants independent of the polynomial degree. The geometric argument controls local complexity after changes of metric and transfers the polynomial rate to the Gaussian kernel.
+What cumulative regret is optimal in stochastic bandits with polynomial, squared exponential or Matérn kernel rewards?
 
-[Read the paper](main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25622431) · [Abstract](https://andotheror.github.io/p/sharp-regret-for-polynomial-and-squared-exponential-bandits.html)
+For squared exponential kernels on a cube of fixed dimension d, the minimax expected regret over T rounds is √T (log T / log log T)^(d/2). This matches the known lower bound and removes a factor √(log T) from the previous upper bound. The same rate holds on the sphere. For Matérn kernels of every fixed smoothness ν > 0 we obtain the sharp rate T^((ν+d)/(2ν+d)), which was open for ν ≥ 2.
 
-Topics: polynomial bandits, squared exponential kernel, cumulative regret.
+Keywords: polynomial bandits, kernel bandits, squared exponential kernel, Matérn kernel, Gaussian process optimization, cumulative regret, linear bandits
 
-AI assisted with developing mathematical results, proofs, and manuscript preparation.
+The [first release](main_old_20261224.pdf) remains available.
